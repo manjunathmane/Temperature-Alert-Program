@@ -8,3 +8,6 @@ elif 15 <= temperature <= 30:
     print("It is Normal.")
 else:
     print("It is Hot.")
+
+fahrenheit = (celsius * 9/5) + 32
+print(f"Temperature in Fahrenheit: {fahrenheit}°F")
