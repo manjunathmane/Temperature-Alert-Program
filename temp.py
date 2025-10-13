@@ -1,12 +1,10 @@
-try:
-    temp = float(input("Enter temperature in degrees Celsius: "))
+# Ask user for temperature input
+temperature = float(input("Enter temperature in degrees Celsius: "))
 
-    if temp < 15:
-        print("The weather is Cold.")
-    elif 15 <= temp <= 30:
-        print("The weather is Normal.")
-    else:
-        print("The weather is Hot.")
-
-except ValueError:
-    print("Invalid input. Please enter a numeric value.")
+# Check temperature category
+if temperature < 15:
+    print("It is Cold.")
+elif 15 <= temperature <= 30:
+    print("It is Normal.")
+else:
+    print("It is Hot.")
